@@ -13,4 +13,10 @@ git remote add origin https://github.com/hclsiva/java8Study.git
 
 git push -u origin master
 
+## push an existing repository from the command line
+
+git remote add origin https://github.com/hclsiva/java8Study.git
+
+git push -u origin master
+
                 
